@@ -1,0 +1,11 @@
+[project]
+name = "python-banking-system-poo"
+version = "0.1.0"
+description = "Sistema bancario em Python orientado a objetos"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
